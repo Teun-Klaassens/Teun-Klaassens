@@ -1,5 +1,5 @@
 # 💫 About Me:
-## About Me<br><br>Hi, I'm Teun Klaassens!<br><br>I'm a third-year HBO-ICT Software Engineering student at The Hague<br>University of Applied Sciences. Before this, I studied Computer Science<br>& Engineering at TU Delft.<br><br>My main interests are Software Engineering, Artificial Intelligence,<br>Cybersecurity and Game Development. I enjoy solving technical problems,<br>learning new technologies and applying my knowledge to real-world projects.<br><br>I'm currently looking for a six-month internship starting in February 2027,<br>where I can learn from experienced developers, contribute to real projects<br>and grow as a software engineer.
+About Me<br><br>Hi, I'm Teun Klaassens!<br><br>I'm a third-year HBO-ICT Software Engineering student at The Hague<br>University of Applied Sciences. Before this, I studied Computer Science<br>& Engineering at TU Delft.<br><br>My main interests are Software Engineering, Artificial Intelligence,<br>Cybersecurity and Game Development. I enjoy solving technical problems,<br>learning new technologies and applying my knowledge to real-world projects.<br><br>I'm currently looking for a six-month internship starting in February 2027,<br>where I can learn from experienced developers, contribute to real projects<br>and grow as a software engineer.
 
 
 ## 🌐 Socials:
