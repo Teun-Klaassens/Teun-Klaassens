@@ -15,4 +15,10 @@ About Me<br><br>Hi, I'm Teun Klaassens!<br><br>I'm a third-year HBO-ICT Software
 ---
 [![](https://komarev.com/ghpvc/?username=Teun-Klaassens&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Client & Publication
+
+This project was developed in collaboration with jem-id
+as part of our Software Engineering programme at
+The Hague University of Applied Sciences.
+
+[Read the article published by jem-id](https://www.jem-id.nl/nl/kennisbank/haagse-hogeschool)
